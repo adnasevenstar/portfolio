@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adna Guedi | Electrical Engineering</title>
+<meta name="description" content="Electrical engineering co-op student: PCB design, embedded systems, instrumentation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="trace" aria-hidden="true"><div class="trace-fill"></div></div>
+
+<header class="bar">
+  <span class="silk">N 53°32′ W 113°29′</span>
+  <nav>
+    <a href="#builds">Builds</a>
+    <a href="#field-notes">Field notes</a>
+    <a href="#bom">Skills</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" type="button" aria-label="Toggle night sky mode">Night sky</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1><em>Adna Guedi</em> 3rd-year electrical engineering student working with circuits, firmware and lab instruments.</h1>
+    <svg class="ring" viewBox="-100 -100 200 200" aria-hidden="true">
+      <g id="ticks"></g>
+      <circle r="62"/><circle r="40" class="thin"/><circle r="3" class="gold"/>
+      <path d="M-62 0H62M0-62V62" class="thin"/>
+    </svg>
+    <p class="silk">REV A &middot; U of Alberta, BSc Electrical Engineering Co-op, Class of 2029</p>
+  </section>
+
+  <div class="ticker" aria-label="Open to co-op starting January 2027, 4 or 8 month term">
+    <div><span>Open to co-op &middot; January 2027 &middot; 4 or 8 month term &nbsp;&nbsp;&#9678;&nbsp;&nbsp;</span><span aria-hidden="true">Open to co-op &middot; January 2027 &middot; 4 or 8 month term &nbsp;&nbsp;&#9678;&nbsp;&nbsp;</span><span aria-hidden="true">Open to co-op &middot; January 2027 &middot; 4 or 8 month term &nbsp;&nbsp;&#9678;&nbsp;&nbsp;</span></div>
+  </div>
+
+  <section id="builds" class="sec">
+    <h2>Builds</h2>
+    <article class="card">
+      <span class="silk">J1</span>
+      <h3>Pomodoro study timer</h3>
+      <p>A custom PCB designed in KiCad around an Adafruit M0 Express. Button-activated work and break intervals, hand-soldered, debugged with a multimeter, then revised after bring-up.</p>
+      <p class="tags">KiCad &middot; C++ &middot; Soldering &middot; Debugging</p>
+      <a href="https://github.com/adnagdel/pomodoro-timer">Schematic, layout and firmware on GitHub</a>
+    </article>
+    <article class="card">
+      <span class="silk">U2</span>
+      <h3>Magnetic field acquisition</h3>
+      <p>Arduino sensor interfacing and Python analysis for Helmholtz coil experiments at the Ultracold Lab.</p>
+      <p class="tags">Arduino &middot; Python &middot; Oscilloscopes</p>
+      <img src="images/spacejewelry.jpeg" alt="Assembled Pomodoro timer PCB">
+    </article>
+    <article class="card">
+      <span class="silk">M3</span>
+      <h3>ENGG 160 mechanical prototype</h3>
+      <p>Team-designed mechanical system, modelled in Autodesk Fusion and printed on Prusa printers, then tested and iterated.</p>
+      <p class="tags">Autodesk Fusion &middot; 3D printing</p>
+    </article>
+  </section>
+
+  <section id="field-notes" class="sec">
+    <h2>Field notes</h2>
+    <p class="note"><b>NSERC Undergraduate Research Award ($6,000), 2025.</b></p>
+    <dl class="log">
+      <dt>May to August 2025</dt><dd><b>Magnetic Field Project,</b> Ultracold Lab. Embedded acquisition code, Python data visualisation, instrument calibration.</dd>
+      <dt>July to August 2024</dt><dd><b>Lichen PhD research,</b> ABMI. Environmental sampling in the lab and in the field across Alberta.</dd>
+      <dt>July to August 2023</dt><dd><b>Sepsis PhD research,</b> Katz Group Centre. Lab testing and sample preparation.</dd>
+    </dl>
+  </section>
+
+  <section id="bom" class="sec">
+    <h2>Bill of materials</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Ref</th><th>Part</th><th>Used for</th></tr></thead>
+        <tbody>
+          <tr><td>U1</td><td>KiCad</td><td>Schematics, PCB layout, datasheet-driven part selection</td></tr>
+          <tr><td>U2</td><td>Python</td><td>Data processing and plotting</td></tr>
+          <tr><td>U3</td><td>C++ / Arduino</td><td>Firmware, sensor interfacing, data acquisition</td></tr>
+          <tr><td>U4</td><td>ARM assembly</td><td>Low-level programming</td></tr>
+          <tr><td>T1</td><td>Oscilloscopes, Helmholtz coils</td><td>Testing and instrumentation</td></tr>
+          <tr><td>T2</td><td>Autodesk Fusion, Prusa</td><td>CAD and prototyping</td></tr>
+          <tr><td>L1</td><td>French, English</td><td>Both fluent</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="seals">
+      <span>WHMIS 2024</span><span>Lab &amp; Chemical Safety 2023</span><span>Laser Safety 2023</span><span>Workplace Violence &amp; Harassment Prevention 2023</span><span>BioSafety 2021</span>
+    </p>
+  </section>
+
+  <section id="contact" class="sec">
+    <h2>Test points</h2>
+    <ul class="pads">
+      <li><a href="mailto:guediele@ualberta.ca">guediele@ualberta.ca</a></li>
+      <li><a href="https://www.linkedin.com/in/adna-guedi/">LinkedIn</a></li>
+      <li><a href="https://github.com/adnagdel">GitHub</a></li>
+      <li><a href="Fall2026_Resume.pdf">Resume (PDF)</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="silk">by Adna Guedi, 2026 &middot; Edmonton, Alberta</footer>
+<script src="script.js"></script>
+</body>
+</html>
