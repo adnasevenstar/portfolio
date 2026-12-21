@@ -3,110 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Adna Guedi | Electrical Engineering</title>
+<title>Adna Guedi | Portfolio 2026</title>
 <meta name="description" content="Electrical engineering co-op student: PCB design, embedded systems, instrumentation.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Gochi+Hand&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--desk:#0e0c0d;--paper:#fafaf6;--folder:#dcd6c9;--pink:#dac9c8;--sage:#d0d4c6;--ink:#403e3e;--plum:#8b4a62;--script:"Pinyon Script",cursive;--hand:"Gochi Hand",cursive}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 .95rem/1.6 Inter,Arial,sans-serif}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+nav{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;padding:1rem;color:var(--paper)}
+nav a{text-decoration:none}
+main{max-width:64rem;margin:auto;padding:0 1rem}
+section{margin-bottom:3rem}
+h1,h2,h3,p{margin-top:0}
+h2{font:400 clamp(3.5rem,10vw,6.5rem)/1 var(--script);margin-bottom:1rem}
+h3{font-size:1.05rem;line-height:1.3;margin-bottom:.4rem}
+.sheet{background:var(--paper);box-shadow:0 14px 30px #0008;padding:clamp(1.25rem,4vw,2.5rem);position:relative}
+.clip{position:relative}
+.clip::before{content:"";position:absolute;top:-18px;left:18px;width:14px;height:46px;border:3px solid #999;border-radius:9px;z-index:2}
+
+.folder{background:var(--folder);padding:clamp(1rem,4vw,3rem);border-radius:0 8px 4px 4px;margin-top:3rem;position:relative}
+.folder::before{content:"Electrical Engineer";position:absolute;right:2rem;bottom:100%;background:var(--folder);padding:.5rem 2rem;border-radius:12px 12px 0 0;color:#6d685e;font-weight:700}
+.cover{min-height:22rem;display:flex;flex-direction:column;justify-content:space-between}
+.cover h1{font:400 clamp(4.5rem,17vw,11rem)/1 var(--script);color:#85827d;margin:1rem 0 0;text-align:center}
+.cover h1 span{display:block;font:400 2.2rem Georgia,serif;color:var(--ink);text-align:right;padding-right:12%}
+.row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+.hello{display:grid;grid-template-columns:1fr 1fr;gap:2rem;overflow:hidden}
+.tag{display:inline-block;background:#000;color:#fff;font:800 3rem/1.2 Inter,sans-serif;padding:0 .5rem}
+.strips{display:flex;gap:2rem;justify-content:center;align-items:flex-start;position:relative;min-height:28rem}
+.strip{background:#161313;padding:8px;display:grid;gap:8px;width:8.5rem;rotate:-3deg}
+.strip+.strip{rotate:2deg}
+.photo{aspect-ratio:1;background:#bdb8b0;position:relative;display:grid;place-items:center;font-size:.7rem}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) sepia(.15)}
+.crayon{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;font:400 clamp(4rem,9vw,6.5rem)/1.05 var(--hand);color:var(--plum);rotate:-7deg;margin:0;pointer-events:none;text-shadow:0 0 3px var(--paper)}
+
+.binder{display:grid;grid-template-columns:1fr 1fr;gap:3rem;position:relative}
+.binder::after{content:"○\A○\A○";white-space:pre;position:absolute;left:50%;top:50%;translate:-50% -50%;font:3rem/3.5 serif;color:#999}
+.binder h3{margin-top:1.5rem}
+.binder p{margin-bottom:.8rem}
+.binder h2{color:#99958f}
+
+.board{background:var(--pink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
+.card{background:var(--paper);padding:1.25rem}
+.card:nth-child(2){background:var(--sage)}
+.dots{display:flex;gap:.6rem;flex-wrap:wrap;padding:0;list-style:none;margin:1.5rem 0 0}
+.dots li{border:1px solid var(--ink);border-radius:99px;padding:.2rem .9rem;font-size:.8rem}
+.contact{background:var(--sage);text-align:center}
+.contact p{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin:0}
+footer{color:var(--pink);text-align:center;padding:0 1rem 2rem}
+@media(max-width:44rem){.binder{grid-template-columns:1fr}.binder::after{display:none}.folder::before{right:1rem}}
+/* folder layers: higher z-index sits on top */
+.stack{position:relative;padding:3.5rem 2.5rem 0 0}
+.back{position:absolute;z-index:1;inset:0 0 3rem 22%;background:var(--paper);padding:1rem 1.5rem;box-shadow:0 4px 12px #0004;rotate:1deg}
+.vellum{position:relative;z-index:2;background:#fafaf6b8;backdrop-filter:blur(1.5px);box-shadow:0 8px 18px #0004;padding:1.5rem;rotate:-.6deg}
+.snap{position:absolute;z-index:3;top:1.5rem;right:.5rem;width:8rem;background:var(--paper);padding:6px 6px 14px;box-shadow:0 5px 12px #0005;rotate:3deg}
+.doily{position:absolute;z-index:4;width:14rem;right:-5rem;bottom:-7rem;pointer-events:none;filter:drop-shadow(0 4px 6px #0006)}
+@media(max-width:44rem){.stack{padding-right:0}.snap{width:6rem;right:-.25rem}.doily{width:8rem;right:-2rem;bottom:-4rem}}
+/* lettering position: a bigger "left" moves it further right */
+.crayon{left:30%;right:-5%}
+@media(max-width:34rem){.hello{grid-template-columns:1fr}.crayon{left:20%;right:0}}
+/* calming backgrounds: change these colours */
+.sheet.hello{background:radial-gradient(circle at 10% 10%,#dbe6ee,#0000 55%),radial-gradient(circle at 90% 90%,#ead9dc,#0000 55%),var(--paper)}
+.sheet.binder{background:linear-gradient(135deg,#e3e9df,#fafaf6 50%,#e4e0ea)}
+.sheet.board{background:radial-gradient(circle at 85% 0,#d9e4ea,#0000 60%),linear-gradient(160deg,#ead9dc,#d0d4c6)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-
-<div class="trace" aria-hidden="true"><div class="trace-fill"></div></div>
-
-<header class="bar">
-  <span class="silk">N 53°32′ W 113°29′</span>
-  <nav>
-    <a href="#builds">Builds</a>
-    <a href="#field-notes">Field notes</a>
-    <a href="#bom">Skills</a>
-    <a href="#contact">Contact</a>
-    <button id="theme" type="button" aria-label="Toggle night sky mode">Night sky</button>
-  </nav>
-</header>
-
+<nav><a href="#about">About</a><a href="#builds">Builds</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
 <main>
-  <section class="hero">
-    <h1><em>Adna Guedi</em> 3rd-year electrical engineering student working with circuits, firmware and lab instruments.</h1>
-    <svg class="ring" viewBox="-100 -100 200 200" aria-hidden="true">
-      <g id="ticks"></g>
-      <circle r="62"/><circle r="40" class="thin"/><circle r="3" class="gold"/>
-      <path d="M-62 0H62M0-62V62" class="thin"/>
-    </svg>
-    <p class="silk">REV A &middot; U of Alberta, BSc Electrical Engineering Co-op, Class of 2029</p>
-  </section>
-
-  <div class="ticker" aria-label="Open to co-op starting January 2027, 4 or 8 month term">
-    <div><span>Open to co-op &middot; January 2027 &middot; 4 or 8 month term &nbsp;&nbsp;&#9678;&nbsp;&nbsp;</span><span aria-hidden="true">Open to co-op &middot; January 2027 &middot; 4 or 8 month term &nbsp;&nbsp;&#9678;&nbsp;&nbsp;</span><span aria-hidden="true">Open to co-op &middot; January 2027 &middot; 4 or 8 month term &nbsp;&nbsp;&#9678;&nbsp;&nbsp;</span></div>
+<section class="folder">
+  <div class="stack">
+  <div class="back">Designed by Adna Guedi</div>
+  <div class="cover vellum">
+    <div></div>
+    <h1>Portfolio <span>2026</span></h1>
+    <div class="row"><a href="https://github.com/adnagdel">@adnagdel</a><a href="mailto:guediele@ualberta.ca">guediele@ualberta.ca</a></div>
   </div>
+  <div class="snap clip"><div class="photo">cover.jpg<img src="images/cover.jpg" alt="Adna" onerror="this.remove()"></div></div>
+  <img class="doily" src="images/doily.png" alt="">
+  </div>
+</section>
 
-  <section id="builds" class="sec">
-    <h2>Builds</h2>
-    <article class="card">
-      <span class="silk">J1</span>
-      <h3>Pomodoro study timer</h3>
-      <p>A custom PCB designed in KiCad around an Adafruit M0 Express. Button-activated work and break intervals, hand-soldered, debugged with a multimeter, then revised after bring-up.</p>
-      <p class="tags">KiCad &middot; C++ &middot; Soldering &middot; Debugging</p>
-      <a href="https://github.com/adnagdel/pomodoro-timer">Schematic, layout and firmware on GitHub</a>
-    </article>
-    <article class="card">
-      <span class="silk">U2</span>
-      <h3>Magnetic field acquisition</h3>
-      <p>Arduino sensor interfacing and Python analysis for Helmholtz coil experiments at the Ultracold Lab.</p>
-      <p class="tags">Arduino &middot; Python &middot; Oscilloscopes</p>
-      <img src="images/spacejewelry.jpeg" alt="Assembled Pomodoro timer PCB">
-    </article>
-    <article class="card">
-      <span class="silk">M3</span>
-      <h3>ENGG 160 mechanical prototype</h3>
-      <p>Team-designed mechanical system, modelled in Autodesk Fusion and printed on Prusa printers, then tested and iterated.</p>
-      <p class="tags">Autodesk Fusion &middot; 3D printing</p>
-    </article>
-  </section>
-
-  <section id="field-notes" class="sec">
-    <h2>Field notes</h2>
-    <p class="note"><b>NSERC Undergraduate Research Award ($6,000), 2025.</b></p>
-    <dl class="log">
-      <dt>May to August 2025</dt><dd><b>Magnetic Field Project,</b> Ultracold Lab. Embedded acquisition code, Python data visualisation, instrument calibration.</dd>
-      <dt>July to August 2024</dt><dd><b>Lichen PhD research,</b> ABMI. Environmental sampling in the lab and in the field across Alberta.</dd>
-      <dt>July to August 2023</dt><dd><b>Sepsis PhD research,</b> Katz Group Centre. Lab testing and sample preparation.</dd>
-    </dl>
-  </section>
-
-  <section id="bom" class="sec">
-    <h2>Bill of materials</h2>
-    <div class="scroll">
-      <table>
-        <thead><tr><th>Ref</th><th>Part</th><th>Used for</th></tr></thead>
-        <tbody>
-          <tr><td>U1</td><td>KiCad</td><td>Schematics, PCB layout, datasheet-driven part selection</td></tr>
-          <tr><td>U2</td><td>Python</td><td>Data processing and plotting</td></tr>
-          <tr><td>U3</td><td>C++ / Arduino</td><td>Firmware, sensor interfacing, data acquisition</td></tr>
-          <tr><td>U4</td><td>ARM assembly</td><td>Low-level programming</td></tr>
-          <tr><td>T1</td><td>Oscilloscopes, Helmholtz coils</td><td>Testing and instrumentation</td></tr>
-          <tr><td>T2</td><td>Autodesk Fusion, Prusa</td><td>CAD and prototyping</td></tr>
-          <tr><td>L1</td><td>French, English</td><td>Both fluent</td></tr>
-        </tbody>
-      </table>
+<section id="about" class="sheet hello">
+  <div>
+    <p class="tag">hello!</p>
+    <p><b>I’m Adna Guedi, a third-year electrical engineering co-op student at the University of Alberta.</b></p>
+    <p>I work with circuits, firmware and lab instruments, from laying out PCBs in KiCad to collecting magnetic field data in a research lab.</p>
+    <p>I’m open to a co-op term starting January 2027, 4 or 8 months.</p>
+  </div>
+  <div class="strips">
+    <div class="strip">
+      <div class="photo">me1.jpg<img src="images/me1.jpg" alt="Adna" onerror="this.remove()"></div>
+      <div class="photo">me2.jpg<img src="images/me2.jpg" alt="Adna" onerror="this.remove()"></div>
+      <div class="photo">me3.jpg<img src="images/me3.jpg" alt="Adna" onerror="this.remove()"></div>
     </div>
-    <p class="seals">
-      <span>WHMIS 2024</span><span>Lab &amp; Chemical Safety 2023</span><span>Laser Safety 2023</span><span>Workplace Violence &amp; Harassment Prevention 2023</span><span>BioSafety 2021</span>
-    </p>
-  </section>
+    <div class="strip">
+      <div class="photo">me4.jpg<img src="images/me4.jpg" alt="Adna" onerror="this.remove()"></div>
+      <div class="photo">me5.jpg<img src="images/me5.jpg" alt="Adna" onerror="this.remove()"></div>
+      <div class="photo">me6.jpg<img src="images/me6.jpg" alt="Adna" onerror="this.remove()"></div>
+    </div>
+    <h2 class="crayon">about<br>my<br>self</h2>
+  </div>
+</section>
 
-  <section id="contact" class="sec">
-    <h2>Test points</h2>
-    <ul class="pads">
-      <li><a href="mailto:guediele@ualberta.ca">guediele@ualberta.ca</a></li>
-      <li><a href="https://www.linkedin.com/in/adna-guedi/">LinkedIn</a></li>
-      <li><a href="https://github.com/adnagdel">GitHub</a></li>
-      <li><a href="Fall2026_Resume.pdf">Resume (PDF)</a></li>
-    </ul>
-  </section>
+<section class="sheet binder">
+  <div>
+    <h2>About</h2>
+    <h3>work experience</h3>
+    <p><b>Magnetic Field Project</b>, Ultracold Lab<br>May to Aug 2025</p>
+    <p><b>Lichen PhD research</b>, ABMI<br>Jul to Aug 2024</p>
+    <p><b>Sepsis PhD research</b>, Katz Group Centre<br>Jul to Aug 2023</p>
+    <h3>language</h3>
+    <p>English and French, both fluent</p>
+  </div>
+  <div>
+    <h3>education</h3>
+    <p><b>BSc Electrical Engineering Co-op</b>, University of Alberta<br>Class of 2029</p>
+    <h3>awards</h3>
+    <p>NSERC Undergraduate Research Award ($6,000), 2025</p>
+    <h3>skills and software</h3>
+    <p>KiCad, Python, C++ and Arduino, ARM assembly, oscilloscopes, Helmholtz coils, Autodesk Fusion, Prusa 3D printing</p>
+    <h2>Me</h2>
+  </div>
+</section>
+
+<section id="builds" class="sheet board">
+  <h2>Builds</h2>
+  <div class="cards">
+    <article class="card clip"><h3>Pomodoro study timer</h3><p>A custom PCB designed in KiCad around an Adafruit M0 Express. Button-activated work and break intervals, hand-soldered, debugged with a multimeter, then revised after bring-up.</p><a href="https://github.com/adnagdel/pomodoro-timer">Schematic, layout and firmware</a></article>
+    <article id="research" class="card clip"><h3>Magnetic field acquisition</h3><p>Arduino sensor interfacing, Python analysis and visualisation, and instrument calibration for Helmholtz coil experiments at the Ultracold Lab.</p></article>
+    <article class="card clip"><h3>ENGG 160 mechanical prototype</h3><p>Team-designed mechanical system, modelled in Autodesk Fusion, printed on Prusa printers, then tested and iterated.</p></article>
+  </div>
+  <ul class="dots"><li>WHMIS 2024</li><li>Lab &amp; Chemical Safety 2023</li><li>Laser Safety 2023</li><li>Workplace Violence &amp; Harassment Prevention 2023</li><li>BioSafety 2021</li></ul>
+</section>
+
+<section id="contact" class="sheet contact">
+  <h2>Say hello</h2>
+  <p><a href="mailto:guediele@ualberta.ca">Email</a><a href="https://www.linkedin.com/in/adna-guedi/">LinkedIn</a><a href="https://github.com/adnagdel">GitHub</a><a href="Fall2026_Resume.pdf">Resume (PDF)</a></p>
+</section>
 </main>
-
-<footer class="silk">by Adna Guedi, 2026 &middot; Edmonton, Alberta</footer>
-<script src="script.js"></script>
+<footer>by Adna Guedi, 2026. Edmonton, Alberta</footer>
 </body>
 </html>
