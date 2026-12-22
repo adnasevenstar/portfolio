@@ -58,10 +58,6 @@ footer{color:var(--pink);text-align:center;padding:0 1rem 2rem}
 /* lettering position */
 .crayon{left:30%;right:-5%}
 @media(max-width:34rem){.hello{grid-template-columns:1fr}.crayon{left:20%;right:0}}
-/* calming backgrounds: change these colours */
-.sheet.hello{background:radial-gradient(circle at 10% 10%,#dbe6ee,#0000 55%),radial-gradient(circle at 90% 90%,#ead9dc,#0000 55%),var(--paper)}
-.sheet.binder{background:linear-gradient(135deg,#e3e9df,#fafaf6 50%,#e4e0ea)}
-.sheet.board{background:radial-gradient(circle at 85% 0,#d9e4ea,#0000 60%),linear-gradient(160deg,#ead9dc,#d0d4c6)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /*  fonts  */
